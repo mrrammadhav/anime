@@ -1,7 +1,89 @@
-<div class="categories">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products</title>
+  <style>
+    .categories { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+
+    
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .product {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .product p { margin: 8px 0 0; }
+  </style>
+</head>
+<body>
+
+  <h2>Products</h2>
+
+  <div class="categories">
     <button class="cat active" data-category="All">All</button>
     <button class="cat" data-category="miniatures">miniatures</button>
     <button class="cat" data-category="posters">posters</button>
     <button class="cat" data-category="key chains">key chains</button>
- </div>
- 
+  </div>
+
+  <div id="product-list" class="product-grid"></div>
+
+  <script>
+    const products = [
+      // miniatures
+      { name: "M 1", category: "miniatures", image: "mini1.jpg" },
+      { name: "M 2", category: "miniatures", image: "mini2.jpg" },
+      { name: "M 3", category: "miniatures", image: "mini3.jpg" },
+
+      // posters
+      { name: "P 1", category: "posters", image: "poster1.jpg" },
+      { name: "P 2", category: "posters", image: "poster2.jpg" },
+      { name: "P 3", category: "posters", image: "poster3.jpg" },
+
+      // key chains
+      { name: "KC 1", category: "key chains", image: "key1.jpg" },
+      { name: "KC 2", category: "key chains", image: "key2.jpg" },
+      { name: "KC 3", category: "key chains", image: "key3.jpg" }
+    ];
+
+    const buttons = document.querySelectorAll(".cat");
+    const list = document.getElementById("product-list");
+
+    function showProducts(chosen) {
+      const filtered = chosen === "All"
+        ? products
+        : products.filter(p => p.category === chosen);
+
+      list.innerHTML = filtered.map(p => `
+        <article class="product">
+          <img src="${p.image}" alt="${p.name}">
+          <p>${p.name}</p>
+        </article>
+      `).join("");
+    }
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        buttons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        showProducts(btn.dataset.category);
+      });
+    });
+
+    showProducts("All");
+  </script>
+
+</body>
+</html>

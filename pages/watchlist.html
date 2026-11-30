@@ -1,5 +1,5 @@
 <label for="categories">Choose a category:</label>
-<select name="categories">
+<select name="categories" id="categories" onchange="showCategory()">
     <option value="All">All</option>
     <option value="Shonen">Shonen</option>
     <option value="Shojo">Shojo</option>
@@ -7,3 +7,163 @@
     <option value="Josei">Josei</option>
     <option value="Kodomo">Kodomo</option>
 </select>
+
+<section class="category" data-category="Shonen">
+    <h2>Shonen</h2>
+    <fieldset>
+        <legend>Naruto</legend>
+        <p>Year: 2002 | Episodes: 220</p>
+        <p>A young ninja dreams of becoming the Hokage.</p>
+    </fieldset>
+    <fieldset>
+        <legend>One Piece</legend>
+        <p>Year: 1999 | Episodes: Ongoing</p>
+        <p>Luffy and his crew sail the Grand Line in search of the One Piece.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Dragon Ball Z</legend>
+        <p>Year: 1989 | Episodes: 291</p>
+        <p>Goku and friends defend Earth from powerful enemies.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Bleach</legend>
+        <p>Year: 2004 | Episodes: 366</p>
+        <p>A teenager becomes a Soul Reaper to fight evil spirits.</p>
+    </fieldset>
+    <fieldset>
+        <legend>My Hero Academia</legend>
+        <p>Year: 2016 | Episodes: 7 seasons</p>
+        <p>A quirkless boy inherits power and trains to be a hero.</p>
+    </fieldset>
+</section>
+
+<section class="category" data-category="Shojo">
+    <h2>Shojo</h2>
+    <fieldset>
+        <legend>Fruits Basket</legend>
+        <p>Year: 2019 | Episodes: 63</p>
+        <p>A girl discovers a family cursed to turn into zodiac animals.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Ouran High School Host Club</legend>
+        <p>Year: 2006 | Episodes: 26</p>
+        <p>A scholarship student gets tangled up with a school's host club.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Sailor Moon</legend>
+        <p>Year: 1992 | Episodes: 200</p>
+        <p>A schoolgirl transforms into a guardian fighting for love and justice.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Cardcaptor Sakura</legend>
+        <p>Year: 1998 | Episodes: 70</p>
+        <p>A girl must recapture magical cards she accidentally released.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Kamisama Kiss</legend>
+        <p>Year: 2012 | Episodes: 25</p>
+        <p>A homeless girl becomes the new god of a shrine.</p>
+    </fieldset>
+</section>
+
+<section class="category" data-category="Seinen">
+    <h2>Seinen</h2>
+    <fieldset>
+        <legend>Berserk</legend>
+        <p>Year: 1997 | Episodes: 25</p>
+        <p>A lone mercenary fights through a dark, brutal fantasy world.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Vinland Saga</legend>
+        <p>Year: 2019 | Episodes: 48</p>
+        <p>A young Viking warrior searches for meaning amid war and revenge.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Monster</legend>
+        <p>Year: 2004 | Episodes: 74</p>
+        <p>A surgeon hunts the patient he once saved who became a killer.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Tokyo Ghoul</legend>
+        <p>Year: 2014 | Episodes: 48</p>
+        <p>A student is transformed into a half-ghoul and struggles to survive.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Cowboy Bebop</legend>
+        <p>Year: 1998 | Episodes: 26</p>
+        <p>Bounty hunters drift through space chasing criminals and their pasts.</p>
+    </fieldset>
+</section>
+
+<section class="category" data-category="Josei">
+    <h2>Josei</h2>
+    <fieldset>
+        <legend>Nana</legend>
+        <p>Year: 2006 | Episodes: 47</p>
+        <p>Two women named Nana meet and become roommates in Tokyo.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Paradise Kiss</legend>
+        <p>Year: 2005 | Episodes: 12</p>
+        <p>A student is drawn into the world of fashion design.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Chihayafuru</legend>
+        <p>Year: 2011 | Episodes: 75</p>
+        <p>A girl chases her dream of becoming a competitive karuta champion.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Princess Jellyfish</legend>
+        <p>Year: 2010 | Episodes: 11</p>
+        <p>A shy, otaku girl's life changes when she meets a stylish stranger.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Honey and Clover</legend>
+        <p>Year: 2005 | Episodes: 24</p>
+        <p>Art students navigate love, friendship and uncertain futures.</p>
+    </fieldset>
+</section>
+
+<section class="category" data-category="Kodomo">
+    <h2>Kodomo</h2>
+    <fieldset>
+        <legend>Doraemon</legend>
+        <p>Year: 1979 | Episodes: Ongoing</p>
+        <p>A robot cat from the future helps a clumsy boy with gadgets.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Pokémon</legend>
+        <p>Year: 1997 | Episodes: Ongoing</p>
+        <p>Ash travels the world to catch Pokémon and become a Master.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Anpanman</legend>
+        <p>Year: 1988 | Episodes: Ongoing</p>
+        <p>A bread-headed hero shares his face to feed the hungry.</p>
+    </fieldset>
+    <fieldset>
+        <legend>Hamtaro</legend>
+        <p>Year: 2000 | Episodes: 296</p>
+        <p>A group of hamsters have adventures as the "Ham-Hams".</p>
+    </fieldset>
+    <fieldset>
+        <legend>Chibi Maruko-chan</legend>
+        <p>Year: 1990 | Episodes: Ongoing</p>
+        <p>A cheerful third-grader enjoys everyday family life.</p>
+    </fieldset>
+</section>
+
+<script>
+    function showCategory() {
+        var selected = document.getElementById("categories").value;
+        var sections = document.querySelectorAll(".category");
+
+        for (var i = 0; i < sections.length; i++) {
+            if (selected === "All" || sections[i].dataset.category === selected) {
+                sections[i].hidden = false;
+            } else {
+                sections[i].hidden = true;
+            }
+        }
+    }
+</script>
